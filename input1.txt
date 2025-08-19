@@ -1,0 +1,2 @@
+Java is a popular programming language. Java is used for web development, mobile apps, and enterprise applications.
+Many developers prefer Java due to its platform independence. Java is easy to learn and powerful.
